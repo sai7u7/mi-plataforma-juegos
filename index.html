@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CyberGamer - Videojuegos Futuristas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">CYBER<span>G</span></div>
+      <img src="assets/logo.svg" alt="CyberGamer logo" style="height:44px;margin-left:8px">
+      <nav class="nav">
+        <a href="#home">Inicio</a>
+        <a href="#reviews">Reseñas</a>
+        <a href="#top">Top</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+    <div class="actions">
+      <button id="themeToggle" aria-label="Alternar tema">🌗</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>Juegos del futuro, hoy</h1>
+        <p class="lead">Noticias, reseñas y rankings pensados para adolescentes gamers.</p>
+        <div class="cta">
+          <a class="btn" href="#reviews">Ver reseñas</a>
+          <a class="btn ghost" href="#top">Top juegos</a>
+        </div>
+      </div>
+      <div class="scene" aria-hidden="true"></div>
+    </section>
+
+    <section id="reviews" class="section cards">
+      <h2>Reseñas rápidas</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Neon Drift</h3>
+          <p>Carreras a gran velocidad en ciudades cibernéticas.</p>
+          <span class="tag">Acción</span>
+        </article>
+        <article class="card">
+          <h3>Orbit Raiders</h3>
+          <p>Dispara, mejora tu nave y domina la órbita.</p>
+          <span class="tag">Multijugador</span>
+        </article>
+        <article class="card">
+          <h3>Echo of Worlds</h3>
+          <p>Aventura narrativa con estética retro-futurista.</p>
+          <span class="tag">Aventura</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="top" class="section">
+      <h2>Top 5 del mes</h2>
+      <ol class="top-list">
+        <li>Neon Drift</li>
+        <li>Orbit Raiders</li>
+        <li>Echo of Worlds</li>
+        <li>Photon Breaker</li>
+        <li>Zero Dawn Remixed</li>
+      </ol>
+    </section>
+
+    <section id="media" class="section">
+      <h2>Imágenes y trailers</h2>
+      <div class="media-grid">
+        <figure class="media-card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0" alt="Neon city racing">
+          <figcaption>Neon Drift — Ciudad cibernética</figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Space shooter">
+          <figcaption>Orbit Raiders — Combate orbital</figcaption>
+        </figure>
+
+        <figure class="media-card video">
+          <div class="video-wrap">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/2Vv-BfVoq4g" title="Trailer ejemplo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <figcaption>Trailer destacado</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Animated scene objects -->
+  <div class="orb orb--1" aria-hidden="true"></div>
+  <div class="orb orb--2" aria-hidden="true"></div>
+  <div id="cursor" class="custom-cursor" aria-hidden="true"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 CyberGamer — Diseño futurista para adolescentes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
